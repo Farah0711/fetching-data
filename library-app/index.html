@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Library App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>📚 Library</h1>
+  
+  <section id="book-list"></section>
+
+  <h2>Add a New Book</h2>
+  <form method="POST" action="/addbook">
+    <input name="title" placeholder="Title" required />
+    <input name="author" placeholder="Author" required />
+    <input name="year" placeholder="Year" type="number" required />
+    <button type="submit">Add Book</button>
+  </form>
+
+  <h2>Update Book</h2>
+  <form method="POST" action="/updatebook">
+    <input name="id" placeholder="Book ID to Update" required />
+    <input name="title" placeholder="New Title" />
+    <input name="author" placeholder="New Author" />
+    <input name="year" placeholder="New Year" type="number" />
+    <button type="submit">Update Book</button>
+  </form>
+
+  <h2>Delete Book</h2>
+  <form method="POST" action="/deletebook">
+    <input name="title" placeholder="Title to Delete" required />
+    <button type="submit">Delete Book</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
